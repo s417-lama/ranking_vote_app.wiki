@@ -14,7 +14,7 @@
 
 #### コマンド 例）
 ```
-$ curl -X POST -H 'Content-Type: application/json' -d '<JSON>' https://<voteapp domain>/app/vote
+$ curl -X POST -H 'Content-Type: application/json' -d '<JSON>' https://<voteapp domain>/api/vote
 ```
 
 #### JSON 例）
