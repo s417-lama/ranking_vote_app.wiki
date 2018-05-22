@@ -43,7 +43,7 @@ GETリクエストを投げる形で行い、JSON形式で各候補者の点数�
 
 #### コマンド 例）
 ```
-$ curl https://<voteapp domain>/app/result
+$ curl https://<voteapp domain>/api/result
 ```
 GETリクエストを投げるだけです。
 
@@ -53,3 +53,18 @@ GETリクエストを投げるだけです。
 ```
 
 こんな感じで、点数の合計が返ってきます。
+
+## GET /api/clear
+投票結果を全て削除します。元には戻りません。
+
+特に認証もないです。GETリクエストを投げるだけです。
+
+#### コマンド 例）
+```
+$ curl https://<voteapp domain>/api/clear
+```
+
+#### 返り値 例）
+```
+{"ok": "ok"}
+```
